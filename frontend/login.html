@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Login | Student Service Portal</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav>
+        <div class="logo">Student Portal</div>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="login.html">Admin Login</a></li>
+        </ul>
+    </nav>
+
+    <div class="container" style="max-width: 400px; margin-top: 5rem;">
+        <h1 style="text-align: center;">Admin Login</h1>
+        <p style="text-align: center; margin-top: 0.5rem;">Access student contact submissions.</p>
+        
+        <form id="loginForm">
+            <label for="username">Username:</label>
+            <input type="text" id="username" name="username" required placeholder="admin">
+
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password" required placeholder="admin123">
+
+            <button type="submit" id="loginBtn">Login</button>
+        </form>
+        <div id="loginResponse" style="margin-top: 1rem; text-align: center; color: var(--accent); font-weight: bold;"></div>
+    </div>
+
+    <footer>
+        &copy; 2026 Student Service Portal. All rights reserved.
+    </footer>
+    <script src="app.js"></script>
+</body>
+</html>

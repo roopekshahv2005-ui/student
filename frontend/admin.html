@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard | Student Service Portal</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav>
+        <div class="logo">Student Portal</div>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="login.html" id="adminLink">Admin Dashboard</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <div id="adminContent" style="display: none;">
+            <div style="display: flex; justify-content: space-between; align-items: center;">
+                <h1>Admin Dashboard</h1>
+                <button id="logoutBtn" style="background: var(--accent); margin: 0; padding: 0.5rem 1rem;">Logout</button>
+            </div>
+            <p style="margin-top: 1rem;">View all student contact submissions received through the portal.</p>
+            
+            <div style="overflow-x: auto; margin-top: 2rem;">
+                <table id="contactTable">
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Name</th>
+                            <th>Email</th>
+                            <th>Message</th>
+                            <th>Date</th>
+                        </tr>
+                    </thead>
+                    <tbody id="contactList">
+                        <!-- Data will be loaded here -->
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <div id="loginMessage" style="text-align: center; margin-top: 5rem;">
+            <h2>Access Denied</h2>
+            <p style="margin-top: 1rem;">You must be logged in as an administrator to view this page.</p>
+            <a href="login.html" style="display: inline-block; margin-top: 1rem; color: var(--primary); font-weight: bold;">Go to Login Page</a>
+        </div>
+    </div>
+
+    <footer>
+        &copy; 2026 Student Service Portal. All rights reserved.
+    </footer>
+    <script src="app.js"></script>
+</body>
+</html>
